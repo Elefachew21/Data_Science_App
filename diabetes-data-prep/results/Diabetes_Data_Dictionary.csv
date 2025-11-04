@@ -1,0 +1,16 @@
+Feature,Description,Data Type
+Pregnant,Number of times pregnant,Integer
+Glucose,Plasma glucose concentration (mg/dL) - Standardized,Continuous
+Diastolic_BP,Diastolic blood pressure (mm Hg) - Standardized,Continuous
+Skin_Fold,Triceps skin fold thickness (mm) - Standardized,Continuous
+Serum_Insulin,2-Hour serum insulin (mu U/ml) - Standardized,Continuous
+BMI,Body mass index (kg/m²) - Standardized,Continuous
+Diabetes_Pedigree,Diabetes pedigree function - Standardized,Continuous
+Age,Age in years - Standardized,Integer
+Age_Group,"Categorical age groups (Young, Middle_Aged, Senior, Elderly)",Categorical
+BMI_Category,"BMI categories (Underweight, Normal, Overweight, Obese)",Categorical
+Glucose_Category,"Glucose level categories (Low, Normal, Prediabetic, Diabetic)",Categorical
+Age_Group_Encoded,Encoded age groups (0-3),Ordinal
+BMI_Category_Encoded,Encoded BMI categories (0-3),Ordinal
+Glucose_Category_Encoded,Encoded glucose categories (0-3),Ordinal
+Class,"Target variable (0 = non-diabetic, 1 = diabetic)",Binary

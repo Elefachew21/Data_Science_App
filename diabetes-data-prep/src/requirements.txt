@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+missingno
+scikit-learn
+imblearn
+pathlib
+os
+
+jupyter
+notebook
+plotly
+pyyaml
